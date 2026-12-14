@@ -14,4 +14,3 @@ Thank you again for testing. It is greatly appreciated!
 
 Tim Dobson
 Retic on the GameMaker forums
-dobson.t.r@gmail.com
