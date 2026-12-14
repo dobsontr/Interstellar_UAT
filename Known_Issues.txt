@@ -1,0 +1,22 @@
+Critical:
+
+
+Notable:
+
+- Horizontal and vertical alignment of Settings elements (easier to do once when closer to final)
+- Default 'non' Fast Menu (Settings->Gameplay) is a bit slow, especially in Settings
+
+
+
+Other:
+- Settings -> Gameplay -> Fast Menu checkbox will speed up menus to get through them a bit quicker (though I appreciate testing in both states)
+- Credits 'pages' are stubs really
+- I'm actively looking for artists to redo some of the UI elements (and add a milky-way swirly effect on the title page and other points of interest), and
+  I want to add a few more animation sequences (e.g., star spirals) for interest.. on my wishlist though.
+
+
+
+ToDo:
+- Play (disabled currently) -> Save/Load/New (master save (json) to file saves(binary))
+- Debug Overlay (only showing FPS at the moment, have to add in everything so far to it)
+- Get more of the actual gameplay done!!
