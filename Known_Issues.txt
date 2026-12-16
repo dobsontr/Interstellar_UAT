@@ -17,6 +17,6 @@ Other:
 
 
 ToDo:
-- Play (disabled currently) -> Save/Load/New (master save (json) to file saves(binary))
+- Confirm Dialog on Save Delete.
 - Debug Overlay (only showing FPS at the moment, have to add in everything so far to it)
 - Get more of the actual gameplay done!!
